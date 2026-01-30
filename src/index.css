@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+:root {
+  --breakpoint-xs: 380px;
+}
